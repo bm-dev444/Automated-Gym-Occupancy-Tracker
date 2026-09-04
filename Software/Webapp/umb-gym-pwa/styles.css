@@ -1,0 +1,36 @@
+/* Simple, mobile-first styles for readability and accessibility */
+:root{
+  --bg:#ffffff;
+  --text:#0a2540;
+  --muted:#4b5563;
+  --card:#f1f5f9;
+  --accent:#0a62a8;
+  --radius:10px;
+  --gap:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+.container{max-width:900px;margin:0 auto;padding:16px}
+.site-header{background:linear-gradient(90deg, #e6f0fb, #ffffff);padding:16px 0;border-bottom:1px solid #e6eef7}
+.site-header h1{margin:0;font-size:1.25rem}
+.muted{color:var(--muted);font-size:0.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--gap);margin-top:12px}
+.card{background:var(--card);padding:12px;border-radius:var(--radius);text-decoration:none;color:inherit;display:block;border:1px solid #e6eef7}
+.card:focus, .card:hover{outline:3px solid rgba(10,98,168,0.12)}
+.card h3{margin:0 0 8px 0;font-size:1rem}
+.card p{margin:0;color:var(--muted);font-size:0.95rem}
+figure{margin:16px 0;padding:0}
+img#chart{width:100%;height:auto;border-radius:6px;border:1px solid #dbe7f5}
+#controls{display:flex;gap:8px;align-items:center;margin-top:8px}
+label{font-weight:600}
+select{padding:8px;border-radius:6px;border:1px solid #cfddea;background:white}
+.site-footer{padding:12px;text-align:center;border-top:1px solid #eef5fb;margin-top:24px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+:focus{outline:3px solid rgba(10,98,168,0.2);outline-offset:2px}

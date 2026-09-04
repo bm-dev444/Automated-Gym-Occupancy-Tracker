@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a2540">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>Facility — UMass Boston Gym Popular Times</title>
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="facility-title">Facility</h1>
+  </header>
+
+  <main id="main" class="container">
+    <nav aria-label="breadcrumb">
+      <a href="index.html">&larr; Back to list</a>
+    </nav>
+
+    <section id="facility-section">
+      <form id="controls" aria-label="Day selection">
+        <label for="day-select">Choose day:</label>
+        <select id="day-select" name="day">
+          <!-- populated by app.js -->
+        </select>
+      </form>
+
+      <figure>
+        <img id="chart" src="" alt="Chart image" />
+        <figcaption id="chart-caption">Historical, aggregate data only.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="muted">Data provided as historical summaries. No live tracking.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

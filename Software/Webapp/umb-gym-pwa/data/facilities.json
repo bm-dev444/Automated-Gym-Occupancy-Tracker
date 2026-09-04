@@ -1,0 +1,89 @@
+{
+  "last_updated_utc": "2026-09-02T05:27:55+00:00",
+  "facilities": [
+    {
+      "name": "Beacon Fitness Center",
+      "slug": "beacon-fitness-center",
+      "charts": {
+        "All_Days_Avg": "charts/Beacon_Fitness_Center_All_Days_Avg_profile.png",
+        "Friday": "charts/Beacon_Fitness_Center_Friday_profile.png",
+        "Monday": "charts/Beacon_Fitness_Center_Monday_profile.png",
+        "Saturday": "charts/Beacon_Fitness_Center_Saturday_profile.png",
+        "Sunday": "charts/Beacon_Fitness_Center_Sunday_profile.png",
+        "Thursday": "charts/Beacon_Fitness_Center_Thursday_profile.png",
+        "Tuesday": "charts/Beacon_Fitness_Center_Tuesday_profile.png",
+        "Wednesday": "charts/Beacon_Fitness_Center_Wednesday_profile.png"
+      }
+    },
+    {
+      "name": "Fox Point Dock",
+      "slug": "fox-point-dock",
+      "charts": {
+        "All_Days_Avg": "charts/Fox_Point_Dock_All_Days_Avg_profile.png",
+        "Friday": "charts/Fox_Point_Dock_Friday_profile.png",
+        "Monday": "charts/Fox_Point_Dock_Monday_profile.png",
+        "Saturday": "charts/Fox_Point_Dock_Saturday_profile.png",
+        "Sunday": "charts/Fox_Point_Dock_Sunday_profile.png",
+        "Thursday": "charts/Fox_Point_Dock_Thursday_profile.png",
+        "Tuesday": "charts/Fox_Point_Dock_Tuesday_profile.png",
+        "Wednesday": "charts/Fox_Point_Dock_Wednesday_profile.png"
+      }
+    },
+    {
+      "name": "Gymnasium",
+      "slug": "gymnasium",
+      "charts": {
+        "All_Days_Avg": "charts/Gymnasium_All_Days_Avg_profile.png",
+        "Friday": "charts/Gymnasium_Friday_profile.png",
+        "Monday": "charts/Gymnasium_Monday_profile.png",
+        "Saturday": "charts/Gymnasium_Saturday_profile.png",
+        "Sunday": "charts/Gymnasium_Sunday_profile.png",
+        "Thursday": "charts/Gymnasium_Thursday_profile.png",
+        "Tuesday": "charts/Gymnasium_Tuesday_profile.png",
+        "Wednesday": "charts/Gymnasium_Wednesday_profile.png"
+      }
+    },
+    {
+      "name": "Ice Rink",
+      "slug": "ice-rink",
+      "charts": {
+        "All_Days_Avg": "charts/Ice_Rink_All_Days_Avg_profile.png",
+        "Friday": "charts/Ice_Rink_Friday_profile.png",
+        "Monday": "charts/Ice_Rink_Monday_profile.png",
+        "Saturday": "charts/Ice_Rink_Saturday_profile.png",
+        "Sunday": "charts/Ice_Rink_Sunday_profile.png",
+        "Thursday": "charts/Ice_Rink_Thursday_profile.png",
+        "Tuesday": "charts/Ice_Rink_Tuesday_profile.png",
+        "Wednesday": "charts/Ice_Rink_Wednesday_profile.png"
+      }
+    },
+    {
+      "name": "Quad Field",
+      "slug": "quad-field",
+      "charts": {
+        "All_Days_Avg": "charts/Quad_Field_All_Days_Avg_profile.png",
+        "Friday": "charts/Quad_Field_Friday_profile.png",
+        "Monday": "charts/Quad_Field_Monday_profile.png",
+        "Saturday": "charts/Quad_Field_Saturday_profile.png",
+        "Sunday": "charts/Quad_Field_Sunday_profile.png",
+        "Thursday": "charts/Quad_Field_Thursday_profile.png",
+        "Tuesday": "charts/Quad_Field_Tuesday_profile.png",
+        "Wednesday": "charts/Quad_Field_Wednesday_profile.png"
+      }
+    },
+    {
+      "name": "Sports Court",
+      "slug": "sports-court",
+      "charts": {
+        "All_Days_Avg": "charts/Sports_Court_All_Days_Avg_profile.png",
+        "Friday": "charts/Sports_Court_Friday_profile.png",
+        "Monday": "charts/Sports_Court_Monday_profile.png",
+        "Saturday": "charts/Sports_Court_Saturday_profile.png",
+        "Sunday": "charts/Sports_Court_Sunday_profile.png",
+        "Thursday": "charts/Sports_Court_Thursday_profile.png",
+        "Tuesday": "charts/Sports_Court_Tuesday_profile.png",
+        "Wednesday": "charts/Sports_Court_Wednesday_profile.png"
+      }
+    }
+  ]
+}
